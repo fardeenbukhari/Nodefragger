@@ -1,0 +1,43 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <g color="#000000">
+    <!-- 5 Arms -->
+    <g transform="translate(50, 50)">
+      <!-- Arm 1 (Top) -->
+      <g transform="rotate(0)">
+        <line x1="-3" y1="-20" x2="-3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <line x1="3" y1="-20" x2="3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="0" cy="-42" r="6" fill="currentColor" stroke="none"/>
+      </g>
+      <!-- Arm 2 -->
+      <g transform="rotate(72)">
+        <line x1="-3" y1="-20" x2="-3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <line x1="3" y1="-20" x2="3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="0" cy="-42" r="6" fill="currentColor" stroke="none"/>
+      </g>
+      <!-- Arm 3 -->
+      <g transform="rotate(144)">
+        <line x1="-3" y1="-20" x2="-3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <line x1="3" y1="-20" x2="3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="0" cy="-42" r="6" fill="currentColor" stroke="none"/>
+      </g>
+      <!-- Arm 4 -->
+      <g transform="rotate(216)">
+        <line x1="-3" y1="-20" x2="-3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <line x1="3" y1="-20" x2="3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="0" cy="-42" r="6" fill="currentColor" stroke="none"/>
+      </g>
+      <!-- Arm 5 -->
+      <g transform="rotate(288)">
+        <line x1="-3" y1="-20" x2="-3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <line x1="3" y1="-20" x2="3" y2="-35" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="0" cy="-42" r="6" fill="currentColor" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- Central Ring -->
+    <!-- Thick black ring, white center -->
+    <circle cx="50" cy="50" r="14" stroke="currentColor" stroke-width="8" fill="white" />
+    <!-- Inner hole is white due to fill="white", but to match the 'donut' look over background, let's keep it simple. -->
+    <!-- If we want transparent center, we need a mask or path usage. But white fill is fine for light mode. -->
+  </g>
+</svg>
